@@ -353,6 +353,22 @@ h1,h2,h3,h4{margin:0;font-weight:800;letter-spacing:-.028em;line-height:1.08;tex
   color:var(--olive);font-weight:800;font-size:1rem;font-variant-numeric:tabular-nums}
 .rplan__d{margin:0;font-size:1.06rem;font-weight:700;letter-spacing:-.014em}
 .rplan__p{margin:.12rem 0 0;font-size:1rem;color:var(--muted)}
+/* Past months, folded away so the current one leads the page. <details>
+   keeps them in the HTML for anyone catching up, and for search engines. */
+.rpast{margin-top:clamp(2.4rem,5vw,3.4rem);border-top:1.5px solid var(--line);padding-top:1.4rem}
+.rpast > summary{display:flex;align-items:center;gap:.65rem;min-height:44px;
+  cursor:pointer;list-style:none;font-size:1.06rem;font-weight:800;
+  letter-spacing:-.014em;color:var(--ink)}
+.rpast > summary::-webkit-details-marker{display:none}
+.rpast > summary::before{content:"";flex:0 0 auto;width:9px;height:9px;
+  border-right:2.4px solid currentColor;border-bottom:2.4px solid currentColor;
+  transform:rotate(-45deg);transition:transform .18s ease;margin-left:.2rem}
+.rpast[open] > summary::before{transform:rotate(45deg)}
+.rpast > summary:hover{color:var(--amber-text)}
+.rpast__hint{font-weight:600;font-size:.92rem;color:var(--muted);letter-spacing:0}
+.rpast__body{padding-top:.4rem}
+.rpast__body .rweek:first-of-type{margin-top:1.4rem}
+
 .rnote{margin:2rem 0 0;color:var(--muted);font-size:.98rem}
 
 /* --- Link cards ----------------------------------------------------------- */
